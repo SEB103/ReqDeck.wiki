@@ -77,7 +77,7 @@ sequenceDiagram
 ## Sending a request
 
 ```mermaid
-flowchart LR
+flowchart TB
     Ed["RequestEditor<br/>RequestSpec"] --> Inh["inheritance<br/>folder auth + variables"]
     Inh --> Res["VariableResolver<br/>{{name}}, response()"]
     Res --> B["RequestBuilder<br/>URL, headers, body source, auth"]

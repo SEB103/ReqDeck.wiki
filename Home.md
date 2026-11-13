@@ -4,7 +4,7 @@
 requests. It keeps your work in one file on your computer, needs no account, and explains
 every part of itself: point at anything and press **F1**.
 
-![ReqDeck with a request and its response](images/response.png)
+![ReqDeck with the samples workspace: collection, request, and response](images/first-request.png)
 
 | | |
 |---|---|
