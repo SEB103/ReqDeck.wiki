@@ -33,7 +33,7 @@ Mark a variable **Secret** for passwords, tokens, and keys:
 
 - its value is masked in the editor;
 - it is **not written to the `.reqdeck` file**; it is kept apart, encrypted for your
-  Windows user account (see [[Workspaces and Data]]);
+  Windows user account (see [Workspaces and Data](Workspaces-and-Data));
 - on another computer the value is asked for again.
 
 When you type a password or token straight into an auth field, ReqDeck shows a hint with

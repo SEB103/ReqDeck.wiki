@@ -1,6 +1,6 @@
 # Testing
 
-ReqDeck has **43 CTest tests**: 41 unit test programs, one QML smoke test, and one screen
+ReqDeck has **46 CTest tests**: 44 unit test programs, one QML smoke test, and one screen
 test program. They run on every push in the CI, and before every release.
 
 ## Kinds of tests
@@ -12,7 +12,7 @@ test program. They run on every push in the CI, and before every release.
 | `ReqDeck.Screens` | `tests/screens` (Qt Quick Test, about 200 test functions) | the real screens with the real C++ services: launcher, tree, editor, response, dialogs, tabs, keyboard, focus, F1 help, themes |
 
 `tests/bench` holds `reqdeck_bench`, a measurement program that is not part of CTest
-(see [[Performance]]).
+(see [Performance](Performance)).
 
 ## No internet needed
 
@@ -38,14 +38,14 @@ application build.
 All tests:
 
 ```powershell
-ctest --preset windows-msvc2022-debug
+ctest --test-dir build/windows-msvc2022-debug -C Debug
 ```
 
 Only the unit tests, or one test:
 
 ```powershell
-ctest --preset windows-msvc2022-debug -R Unit
-ctest --preset windows-msvc2022-debug -R JsonPath.Unit --output-on-failure
+ctest --test-dir build/windows-msvc2022-debug -C Debug -R Unit
+ctest --test-dir build/windows-msvc2022-debug -C Debug -R JsonPath.Unit --output-on-failure
 ```
 
 One test function of a unit test program, directly:
@@ -55,13 +55,13 @@ build\windows-msvc2022-debug\Debug\tst_jsonpath.exe evaluatesRfcExamples
 ```
 
 The Quick Test programs write their report to a file (`tst_qml.txt`, `tst_screens.txt` in
-`build\<preset>\tests`), because they print nothing to the console there. The CI shows
+`build\windows-msvc2022-debug\tests`), because they print nothing to the console there. The CI shows
 the report when a screen test fails.
 
 ## Lint
 
 ```powershell
-cmake --build --preset windows-msvc2022-debug --target all_qmllint
+cmake --build build/windows-msvc2022-debug --config Debug --target all_qmllint
 ```
 
 `qmllint` must report no warnings.

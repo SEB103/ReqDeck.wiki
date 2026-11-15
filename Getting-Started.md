@@ -36,15 +36,15 @@ Things to try in the response:
 - Open **Params** and add a row; the URL follows.
 - Look at the URLs: `{{placeholderUrl}}` and `{{baseUrl}}` are **variables** from the
   environment *Public test APIs*, chosen in the top bar. See
-  [[Variables and Environments]].
+  [Variables and Environments](Variables-and-Environments).
 
 ![Environments](images/environments.png)
 
 ## 4. Ask for help on anything
 
-Point at any field or button and press **F1**. A short explanation appears, in English or
-Russian. *Help → Beginner Guide* opens a longer PDF guide that starts with these
-samples.
+Point at any field or button and press **F1**. A short explanation appears, in the
+language of the interface. **More** below it opens the matching section of this manual,
+and *Help → User Manual* opens the manual at its start.
 
 ## 5. Make your own workspace
 
@@ -54,4 +54,4 @@ samples.
    changes.
 
 Already have requests elsewhere? Use *File → Import Collection…* or paste a cURL command:
-see [[Import and Export]].
+see [Import and Export](Import-and-Export).

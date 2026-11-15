@@ -66,7 +66,7 @@ Main parts of a request:
 | `timeoutMs` | transfer timeout; `0` means the default of 30 seconds |
 
 Folders can carry `auth` and `variables` of their own; requests inside take them over
-(see [[Variables and Environments]]).
+(see [Variables and Environments](Variables-and-Environments)).
 
 ReqDeck checks a file when it opens it and refuses one it cannot read safely, with a
 message that says why.
@@ -90,8 +90,9 @@ Some data must not travel with the file. ReqDeck keeps it in its data folder (se
 | Copies before a format change | `backups\` | the secrets in them stay encrypted |
 | History of sent requests | `history.json` | plain JSON; credential values removed |
 
-Because the encryption is tied to your Windows account, secrets do not work on another
-computer. There, ReqDeck asks for the values again, and saving still works.
+> [!NOTE]
+> Because the encryption is tied to your Windows account, secrets do not work on another
+> computer. There, ReqDeck asks for the values again, and saving still works.
 
 ## History
 

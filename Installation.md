@@ -30,7 +30,7 @@ It changes no settings of other programs.
 ### Silent install
 
 ```bat
-ReqDeck-1.0.0-Setup.exe install --root "C:\Program Files\ReqDeck" --accept-licenses --default-answer --confirm-command
+ReqDeck-1.2.0-Setup.exe install --root "C:\Program Files\ReqDeck" --accept-licenses --default-answer --confirm-command
 ```
 
 Installing into `Program Files` needs administrator rights; a folder inside the user
@@ -64,7 +64,7 @@ folder freely, and nothing is written to `%LOCALAPPDATA%`.
 | Logs | `%LOCALAPPDATA%\ReqDeck\ReqDeck\log` | `logs\` |
 | Default folder for new workspaces | `Documents\ReqDeck` | `data\workspaces` |
 
-A workspace file itself lives wherever you save it. See [[Workspaces and Data]].
+A workspace file itself lives wherever you save it. See [Workspaces and Data](Workspaces-and-Data).
 
 ## Updates
 
@@ -80,4 +80,4 @@ A workspace file itself lives wherever you save it. See [[Workspaces and Data]].
 
 The launcher shows your recent workspaces and **Open Samples**. The samples workspace sends
 requests to two public test services, `httpbin.org` and `jsonplaceholder.typicode.com`.
-Continue with [[Getting Started]].
+Continue with [Getting Started](Getting-Started).
